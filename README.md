@@ -1,6 +1,7 @@
 # Backend Node EC2
 
-Servidor HTTP mínimo con Express, sin rutas ni base de datos.
+Servidor Express mínimo con el endpoint `GET /api/health`, que responde
+`{"status":"ok"}`. No requiere base de datos.
 
 1. Copia `.env.example` a `.env`.
 2. Inicia el servidor con `npm start` o `docker compose up -d --build`.
